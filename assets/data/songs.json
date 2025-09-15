@@ -1,0 +1,2003 @@
+[
+  {
+    "id": 1,
+    "title": "Abba, Baba",
+    "number": 45,
+    "txtPath": "assets/lyrics/abbababa.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 2,
+    "title": "Abrahamu",
+    "number": 55,
+    "txtPath": "assets/lyrics/abrahamu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 3,
+    "title": "Ainuke Mungu",
+    "number": 119,
+    "txtPath": "assets/lyrics/ainukemungu.txt",
+    "audioPath": "",
+    "reference": "Zab 67"
+  },
+  {
+    "id": 4,
+    "title": "Akedà",
+    "number": 222,
+    "txtPath": "assets/lyrics/akeda.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 5,
+    "title": "Aleluya kwa shangilio la Enjili",
+    "number": 24,
+    "txtPath": "assets/lyrics/aleluyakwashangiliolaenjili.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 6,
+    "title": "Aleluya, msifuni Mungu",
+    "number": 43,
+    "txtPath": "assets/lyrics/aleluyamsifunimungu.txt",
+    "audioPath": "",
+    "reference": "Zab 150"
+  },
+  {
+    "id": 7,
+    "title": "Aleluya, unakuja ufalme",
+    "number": 45,
+    "txtPath": "assets/lyrics/aleluyaunakujaufalme.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 8,
+    "title": "Aleluya ya Paska",
+    "number": 24,
+    "txtPath": "assets/lyrics/aleluyayapaska.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 9,
+    "title": "Amefufuka",
+    "number": 31,
+    "txtPath": "assets/lyrics/amefufuka.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 10,
+    "title": "Amen, amen, amen",
+    "number": 74,
+    "txtPath": "assets/lyrics/amenamenamen.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 11,
+    "title": "Amepaa mchungaji mwema",
+    "number": 17,
+    "txtPath": "assets/lyrics/amepaamchungajimwema.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 12,
+    "title": "Anapanda Bwana Mungu",
+    "number": 87,
+    "txtPath": "assets/lyrics/anapandabwanamungu.txt",
+    "audioPath": "",
+    "reference": "Zab 46"
+  },
+  {
+    "id": 13,
+    "title": "Anibusu",
+    "number": 267,
+    "txtPath": "assets/lyrics/anibusu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 14,
+    "title": "Avumilia",
+    "number": 154,
+    "txtPath": "assets/lyrics/avumilia.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 15,
+    "title": "Baada ya sabato",
+    "number": 139,
+    "txtPath": "assets/lyrics/baadayasabato.txt",
+    "audioPath": "",
+    "reference": "Hayupo hapa"
+  },
+  {
+    "id": 16,
+    "title": "Baraka juu ya maji ya kisima cha Ubatizo",
+    "number": 10,
+    "txtPath": "assets/lyrics/barakajuuyamajiyakisimachaubatizo.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 17,
+    "title": "Baraka kwa ibada ya Utubio",
+    "number": 3,
+    "txtPath": "assets/lyrics/barakakwaibadayautubio.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 18,
+    "title": "Benedictus",
+    "number": 50,
+    "txtPath": "assets/lyrics/benedictus.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 19,
+    "title": "Bikira wa ushangao",
+    "number": 111,
+    "txtPath": "assets/lyrics/bikirawaushangao.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 20,
+    "title": "Binti za Yerusalemu",
+    "number": 104,
+    "txtPath": "assets/lyrics/bintizayerusalemu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 21,
+    "title": "Bwana amenipa",
+    "number": 207,
+    "txtPath": "assets/lyrics/bwanaamenipa.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 22,
+    "title": "Bwana amwambia Bwana wangu",
+    "number": 115,
+    "txtPath": "assets/lyrics/bwanaamwambiabwanawangu.txt",
+    "audioPath": "",
+    "reference": "Zab 109"
+  },
+  {
+    "id": 23,
+    "title": "Bwana anakuja na vazi la Ufalme",
+    "number": 95,
+    "txtPath": "assets/lyrics/bwanaanakujanavazilaufalme.txt",
+    "audioPath": "",
+    "reference": "Zab 93"
+  },
+  {
+    "id": 24,
+    "title": "Bwana anatangaza habari",
+    "number": 102,
+    "txtPath": "assets/lyrics/bwanaanatangazahabari.txt",
+    "audioPath": "",
+    "reference": "Zab 67"
+  },
+  {
+    "id": 25,
+    "title": "Bwana mchungaji wangu",
+    "number": 60,
+    "txtPath": "assets/lyrics/bwanamchungajiwangu.txt",
+    "audioPath": "",
+    "reference": "Zab 22"
+  },
+  {
+    "id": 26,
+    "title": "Bwana ndiye mwana na wokovu wangu",
+    "number": 44,
+    "txtPath": "assets/lyrics/bwanandiyemwananawokovuwangu.txt",
+    "audioPath": "",
+    "reference": "Zab 26"
+  },
+  {
+    "id": 27,
+    "title": "Bwana, sikiliza sala yangu",
+    "number": 138,
+    "txtPath": "assets/lyrics/bwanasikilizasalayangu.txt",
+    "audioPath": "",
+    "reference": "Zab 142"
+  },
+  {
+    "id": 28,
+    "title": "Caritas Christi",
+    "number": 286,
+    "txtPath": "assets/lyrics/caritaschristi.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 29,
+    "title": "Carmen ’63",
+    "number": 285,
+    "txtPath": "assets/lyrics/carmen63.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 30,
+    "title": "Chipuko linatoka shinani mwa Yese",
+    "number": 123,
+    "txtPath": "assets/lyrics/chipukolinatokashinanimwayese.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 31,
+    "title": "Dayenu",
+    "number": 70,
+    "txtPath": "assets/lyrics/dayenu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 32,
+    "title": "Debora",
+    "number": 205,
+    "txtPath": "assets/lyrics/debora.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 33,
+    "title": "Ee Bwana, moyo wangu haudai tena",
+    "number": 217,
+    "txtPath": "assets/lyrics/eebwanamoyowanguhaudaitena.txt",
+    "audioPath": "",
+    "reference": "Zab 131"
+  },
+  {
+    "id": 34,
+    "title": "Ee Bwana, Mungu wetu",
+    "number": 109,
+    "txtPath": "assets/lyrics/eebwanamunguwetu.txt",
+    "audioPath": "",
+    "reference": "Zab 8"
+  },
+  {
+    "id": 35,
+    "title": "Ee Bwana, unisaidie, ee Bwana",
+    "number": 288,
+    "txtPath": "assets/lyrics/eebwanaunisaidieeebwana.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 36,
+    "title": "Ee Bwana, usinikemee katika hasira yako",
+    "number": 127,
+    "txtPath": "assets/lyrics/eebwanausinikemeekatikahasirayako.txt",
+    "audioPath": "",
+    "reference": "Zab 6"
+  },
+  {
+    "id": 37,
+    "title": "Ee Bwana, wanichunguza na kunijua",
+    "number": 213,
+    "txtPath": "assets/lyrics/eebwanawanichunguzanakunijua.txt",
+    "audioPath": "",
+    "reference": "Zab 139"
+  },
+  {
+    "id": 38,
+    "title": "Ee mauti, us hindi wako uko wapi ?",
+    "number": 51,
+    "txtPath": "assets/lyrics/eemautiushindiwakoukowapi.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 39,
+    "title": "Ee Mungu, kwa jina lako uniokoe",
+    "number": 136,
+    "txtPath": "assets/lyrics/eemungukwajinalakouniokoe.txt",
+    "audioPath": "",
+    "reference": "Zab 53"
+  },
+  {
+    "id": 40,
+    "title": "Ee Mungu, ndiwe Mungu wangu",
+    "number": 87,
+    "txtPath": "assets/lyrics/eemungundiwemunguwangu.txt",
+    "audioPath": "",
+    "reference": "Zab 62"
+  },
+  {
+    "id": 41,
+    "title": "Ee nafsi yangu, umbariki Bwana",
+    "number": 93,
+    "txtPath": "assets/lyrics/eenafsiyanguumbarikibwana.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 42,
+    "title": "Ee nafsi yangu, umbariki Yahwe",
+    "number": 34,
+    "txtPath": "assets/lyrics/eenafsiyanguumbarikiyahwe.txt",
+    "audioPath": "",
+    "reference": "Zab 102"
+  },
+  {
+    "id": 43,
+    "title": "Ee Yesu, mpendwa wangu",
+    "number": 279,
+    "txtPath": "assets/lyrics/eeyesumpendwawangu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 44,
+    "title": "Eli, Eli, lamma sabactani",
+    "number": 214,
+    "txtPath": "assets/lyrics/elielilammasabactani.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 45,
+    "title": "Enyi malango",
+    "number": 59,
+    "txtPath": "assets/lyrics/enyimalango.txt",
+    "audioPath": "",
+    "reference": "Zab 23"
+  },
+  {
+    "id": 46,
+    "title": "Evenu shalom alehem",
+    "number": 44,
+    "txtPath": "assets/lyrics/evenushalomalehem.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 47,
+    "title": "Furahini ndugu",
+    "number": 36,
+    "txtPath": "assets/lyrics/furahinindugu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 48,
+    "title": "Gloria",
+    "number": 128,
+    "txtPath": "assets/lyrics/gloria.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 49,
+    "title": "Hakuna mtu awezaye mutumikia Bwana wawili",
+    "number": 216,
+    "txtPath": "assets/lyrics/hakunamtuawezayemutumikiabwanawawili.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 50,
+    "title": "Hayupo hapa",
+    "number": 139,
+    "txtPath": "assets/lyrics/hayupohapa.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 51,
+    "title": "Heri kwa mtu",
+    "number": 118,
+    "txtPath": "assets/lyrics/herikwamtu.txt",
+    "audioPath": "",
+    "reference": "Zab 127"
+  },
+  {
+    "id": 52,
+    "title": "Heri mtu",
+    "number": 116,
+    "txtPath": "assets/lyrics/herimtu.txt",
+    "audioPath": "",
+    "reference": "Zab 1"
+  },
+  {
+    "id": 53,
+    "title": "Hii ndiyo amri yangu mimi",
+    "number": 145,
+    "txtPath": "assets/lyrics/hiindiyoamriyangumimi.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 54,
+    "title": "Hivyo anena aliye amen",
+    "number": 202,
+    "txtPath": "assets/lyrics/hivyoanenaaliyeamen.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 55,
+    "title": "Ikiwa leo mnasikia sauti yake",
+    "number": 68,
+    "txtPath": "assets/lyrics/ikiwaleomnasikiasautiyake.txt",
+    "audioPath": "",
+    "reference": "Zab 94"
+  },
+  {
+    "id": 56,
+    "title": "Ikiwa ndiye Bwana niliyemkimbilia",
+    "number": 101,
+    "txtPath": "assets/lyrics/ikiwandiyebwananiliyemkimbilia.txt",
+    "audioPath": "",
+    "reference": "Zab 10"
+  },
+  {
+    "id": 57,
+    "title": "Ikiwa mumefufuka na Kristu",
+    "number": 293,
+    "txtPath": "assets/lyrics/ikiwamumefufukanakristu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 58,
+    "title": "Israeli, angali mtoto, nilimpenda",
+    "number": 91,
+    "txtPath": "assets/lyrics/israeliangalimtotonilimpenda.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 59,
+    "title": "Jinsi ilivyo vema na kupendeza",
+    "number": 37,
+    "txtPath": "assets/lyrics/jinsiilivyovemanakupendeza.txt",
+    "audioPath": "",
+    "reference": "Zab  132"
+  },
+  {
+    "id": 60,
+    "title": "Jinsi yapendezavyo makao yako",
+    "number": 94,
+    "txtPath": "assets/lyrics/jinsiyapendezavyomakaoyako.txt",
+    "audioPath": "",
+    "reference": "Zab 83"
+  },
+  {
+    "id": 61,
+    "title": "Kaa peke yako na nyamaza",
+    "number": 201,
+    "txtPath": "assets/lyrics/kaapekeyakonanyamaza.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 62,
+    "title": "Kama asali inavyotona",
+    "number": 278,
+    "txtPath": "assets/lyrics/kamaasaliinavyotona.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 63,
+    "title": "Kama ayala",
+    "number": 80,
+    "txtPath": "assets/lyrics/kamaayala.txt",
+    "audioPath": "",
+    "reference": "Zab 41 -42"
+  },
+  {
+    "id": 64,
+    "title": "Kama Bwana asipojenga nyumba",
+    "number": 75,
+    "txtPath": "assets/lyrics/kamabwanaasipojenganyumba.txt",
+    "audioPath": "",
+    "reference": "Zab 126"
+  },
+  {
+    "id": 65,
+    "title": "Kama kondoo aonaye",
+    "number": 149,
+    "txtPath": "assets/lyrics/kamakondooaonaye.txt",
+    "audioPath": "",
+    "reference": "Tenzi ya Romano Melode"
+  },
+  {
+    "id": 66,
+    "title": "Kama msukumo wa hasira",
+    "number": 211,
+    "txtPath": "assets/lyrics/kamamsukumowahasira.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 67,
+    "title": "Kama wahukumiwa kifo",
+    "number": 264,
+    "txtPath": "assets/lyrics/kamawahukumiwakifo.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 68,
+    "title": "Kando ya mito ya Babeli",
+    "number": 61,
+    "txtPath": "assets/lyrics/kandoyamitoyababeli.txt",
+    "audioPath": "",
+    "reference": "Zab 136"
+  },
+  {
+    "id": 69,
+    "title": "Katikati ya umati kubwa",
+    "number": 146,
+    "txtPath": "assets/lyrics/katikatiyaumatikubwa.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 70,
+    "title": "Kristu Yesu ni Bwana !",
+    "number": 64,
+    "txtPath": "assets/lyrics/kristuyesunibwana.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 71,
+    "title": "Kwa kafara ya Paska",
+    "number": 71,
+    "txtPath": "assets/lyrics/kwakafarayapaska.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 72,
+    "title": "Kwa karamu ya Mwana kondoo",
+    "number": 16,
+    "txtPath": "assets/lyrics/kwakaramuyamwanakondoo.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 73,
+    "title": "Kwa mapendo ya ndugu zangu",
+    "number": 76,
+    "txtPath": "assets/lyrics/kwamapendoyanduguzangu.txt",
+    "audioPath": "",
+    "reference": "Zab 121"
+  },
+  {
+    "id": 74,
+    "title": "Kwa nini usiku huu",
+    "number": 83,
+    "txtPath": "assets/lyrics/kwaniniusikuhuu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 75,
+    "title": "Kwak o, Bwana, kwa sauti yangu",
+    "number": 122,
+    "txtPath": "assets/lyrics/kwakobwanakwasautiyangu.txt",
+    "audioPath": "",
+    "reference": "Zab 141"
+  },
+  {
+    "id": 76,
+    "title": "Kwako, ee Bwana, nainua nafsi yangu",
+    "number": 124,
+    "txtPath": "assets/lyrics/kwakoeebwananainuanafsiyangu.txt",
+    "audioPath": "",
+    "reference": "Zab 24"
+  },
+  {
+    "id": 77,
+    "title": "Kwako nainua macho yangu",
+    "number": 126,
+    "txtPath": "assets/lyrics/kwakonainuamachoyangu.txt",
+    "audioPath": "",
+    "reference": "Zab 122"
+  },
+  {
+    "id": 78,
+    "title": "Kwako we, mji wa Mungu",
+    "number": 32,
+    "txtPath": "assets/lyrics/kwakowemjiwamungu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 79,
+    "title": "Kwani nira yangu ni laini",
+    "number": 99,
+    "txtPath": "assets/lyrics/kwaninirayangunilaini.txt",
+    "audioPath": "",
+    "reference": "Njooni kwangu ninyi wote"
+  },
+  {
+    "id": 80,
+    "title": "Kwenye usiku wa giza",
+    "number": 290,
+    "txtPath": "assets/lyrics/kwenyeusikuwagiza.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 81,
+    "title": "Litania ya Utubio",
+    "number": 2,
+    "txtPath": "assets/lyrics/litaniayautubio2.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 82,
+    "title": "Litania ya Utubio",
+    "number": 1,
+    "txtPath": "assets/lyrics/litaniayautubio1.txt",
+    "audioPath": "",
+    "reference": "namna fupi"
+  },
+  {
+    "id": 83,
+    "title": "Litania ya Watakatifu",
+    "number": 28,
+    "txtPath": "assets/lyrics/litaniayawatakatifu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 84,
+    "title": "Maendeleo ya Paska",
+    "number": 71,
+    "txtPath": "assets/lyrics/maendeleoyapaska.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 85,
+    "title": "Maendeleo ya Pentekoste",
+    "number": 20,
+    "txtPath": "assets/lyrics/maendeleoyapentekoste.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 86,
+    "title": "Mafundisho mlimani",
+    "number": 291,
+    "txtPath": "assets/lyrics/mafundishomlimani.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 87,
+    "title": "Magnificat",
+    "number": 47,
+    "txtPath": "assets/lyrics/magnificat.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 88,
+    "title": "Mahali karibu nami",
+    "number": 66,
+    "txtPath": "assets/lyrics/mahalikaribunami.txt",
+    "audioPath": "",
+    "reference": "Maria, mdogo Maria"
+  },
+  {
+    "id": 89,
+    "title": "Maombolezo ya Bwana",
+    "number": 108,
+    "txtPath": "assets/lyrics/maombolezoyabwana.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 90,
+    "title": "Maria, mama wa njia iwakayo",
+    "number": 132,
+    "txtPath": "assets/lyrics/mariamamawanjiaiwakayo.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 91,
+    "title": "Maria, Mama ya Eklezya",
+    "number": 106,
+    "txtPath": "assets/lyrics/mariamamayaeklezya.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 92,
+    "title": "Maria,njiwa asiye oza",
+    "number": 151,
+    "txtPath": "assets/lyrics/marianjiwaasiyeoza.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 93,
+    "title": "Maria, mdogo Maria",
+    "number": 66,
+    "txtPath": "assets/lyrics/mariamdogomaria.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 94,
+    "title": "Maria, nyumba ya baraka",
+    "number": 112,
+    "txtPath": "assets/lyrics/marianyumbayabaraka.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 95,
+    "title": "Maria, Sancta Maria",
+    "number": 121,
+    "txtPath": "assets/lyrics/mariasanctamaria.txt",
+    "audioPath": "",
+    "reference": "Maria wa Jasna Gora"
+  },
+  {
+    "id": 96,
+    "title": "Maria wa Jasna Gora",
+    "number": 121,
+    "txtPath": "assets/lyrics/mariawajasnagora.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 97,
+    "title": "Masiya Simba kwa kushinda",
+    "number": 150,
+    "txtPath": "assets/lyrics/masiyasimbakwakushinda.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 98,
+    "title": "Matakatifu, Matakatifu, Matakatifu",
+    "number": 7,
+    "txtPath": "assets/lyrics/matakatifumatakatifumatakatifu.txt",
+    "audioPath": "",
+    "reference": "1988"
+  },
+  {
+    "id": 99,
+    "title": "Matangazo ya Paska",
+    "number": 12,
+    "txtPath": "assets/lyrics/matangazoyapaska.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 100,
+    "title": "Mavuno ya mataifa",
+    "number": 114,
+    "txtPath": "assets/lyrics/mavunoyamataifa.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 101,
+    "title": "Mbarikieni Bwana",
+    "number": 103,
+    "txtPath": "assets/lyrics/mbarikienibwana.txt",
+    "audioPath": "",
+    "reference": "Zab 133"
+  },
+  {
+    "id": 102,
+    "title": "Mbarikiwa awe Mungu",
+    "number": 212,
+    "txtPath": "assets/lyrics/mbarikiwaawemungu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 103,
+    "title": "Mbele yake huficha uso",
+    "number": 273,
+    "txtPath": "assets/lyrics/mbeleyakehufichauso.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 104,
+    "title": "Mbele ya malaika",
+    "number": 90,
+    "txtPath": "assets/lyrics/mbeleyamalaika.txt",
+    "audioPath": "",
+    "reference": "Zab 137"
+  },
+  {
+    "id": 105,
+    "title": "Mbinguni ilitokea",
+    "number": 282,
+    "txtPath": "assets/lyrics/mbinguniilitokea.txt",
+    "audioPath": "",
+    "reference": "Mwanamke amevikwa jua"
+  },
+  {
+    "id": 106,
+    "title": "Mbona mataifa wafanya fitina ?",
+    "number": 79,
+    "txtPath": "assets/lyrics/mbonamataifawafanyafitina.txt",
+    "audioPath": "",
+    "reference": "Zab 2"
+  },
+  {
+    "id": 107,
+    "title": "Mfanyie Bwana shangwe",
+    "number": 81,
+    "txtPath": "assets/lyrics/mfanyiebwanashangwe.txt",
+    "audioPath": "",
+    "reference": "Zab 99"
+  },
+  {
+    "id": 108,
+    "title": "Misinji yake",
+    "number": 221,
+    "txtPath": "assets/lyrics/misinjiyake.txt",
+    "audioPath": "",
+    "reference": "Zab 87"
+  },
+  {
+    "id": 109,
+    "title": "Mjinga awaza hakuna Mungu",
+    "number": 137,
+    "txtPath": "assets/lyrics/mjingaawazahakunamungu.txt",
+    "audioPath": "",
+    "reference": "Zab 13"
+  },
+  {
+    "id": 110,
+    "title": "Mkanyaga zabibu",
+    "number": 208,
+    "txtPath": "assets/lyrics/mkanyagazabibu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 111,
+    "title": "Mlie kwa furaha",
+    "number": 81,
+    "txtPath": "assets/lyrics/mliekwafuraha.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 112,
+    "title": "Mpaka lini",
+    "number": 35,
+    "txtPath": "assets/lyrics/mpakalini.txt",
+    "audioPath": "",
+    "reference": "Zab 12"
+  },
+  {
+    "id": 113,
+    "title": "Mpandaji mbegu",
+    "number": 209,
+    "txtPath": "assets/lyrics/mpandajimbegu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 114,
+    "title": "Mpendwa wangu ni kwangu",
+    "number": 268,
+    "txtPath": "assets/lyrics/mpendwawangunikwangu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 115,
+    "title": "Msifuni Bwana kutoka mbinguni",
+    "number": 42,
+    "txtPath": "assets/lyrics/msifunibwanakutokambinguni.txt",
+    "audioPath": "",
+    "reference": "Zab 148"
+  },
+  {
+    "id": 116,
+    "title": "Msifuni Bwana watu wote wa dunia",
+    "number": 54,
+    "txtPath": "assets/lyrics/msifunibwanawatuwotewadunia.txt",
+    "audioPath": "",
+    "reference": "Zab 116"
+  },
+  {
+    "id": 117,
+    "title": "Msishindane na uovu",
+    "number": 266,
+    "txtPath": "assets/lyrics/msishindanenauovu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 118,
+    "title": "Mtakatifu – Hosanna ya Matawi",
+    "number": 6,
+    "txtPath": "assets/lyrics/mtakatifuhosannayamatawi.txt",
+    "audioPath": "",
+    "reference": "na wakati ya Paska"
+  },
+  {
+    "id": 119,
+    "title": "Mtakatifu",
+    "number": 7,
+    "txtPath": "assets/lyrics/mtakatifu.txt",
+    "audioPath": "",
+    "reference": "1983"
+  },
+  {
+    "id": 120,
+    "title": "Mtakatifu ndiye Bwana",
+    "number": 6,
+    "txtPath": "assets/lyrics/mtakatifundiyebwana.txt",
+    "audioPath": "",
+    "reference": "Wakati wa Majilio"
+  },
+  {
+    "id": 121,
+    "title": "Mtakatifu ya Wakati katika Mwaka",
+    "number": 5,
+    "txtPath": "assets/lyrics/mtakatifuyawakatikatikamwaka.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 122,
+    "title": "Mtulizeni taifa langu",
+    "number": 96,
+    "txtPath": "assets/lyrics/mtulizenitaifalangu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 123,
+    "title": "Mungu wangu anakuja",
+    "number": 73,
+    "txtPath": "assets/lyrics/munguwanguanakuja.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 124,
+    "title": "Mungu yeye aliyesema",
+    "number": 263,
+    "txtPath": "assets/lyrics/munguyeyealiyesema.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 125,
+    "title": "Mvaeni daraya ya Mungu",
+    "number": 220,
+    "txtPath": "assets/lyrics/mvaenidarayayamungu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 126,
+    "title": "Mwaambie walio na moyo wa hofu",
+    "number": 86,
+    "txtPath": "assets/lyrics/mwaambiewalionamoyowahofu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 127,
+    "title": "Mwana kondoo jike wa Mungu",
+    "number": 272,
+    "txtPath": "assets/lyrics/mwanakondoojikewamungu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 128,
+    "title": "Mwanamke amevikwa jua",
+    "number": 282,
+    "txtPath": "assets/lyrics/mwanamkeamevikwajua.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 129,
+    "title": "Nainua macho yangu kwa milima",
+    "number": 67,
+    "txtPath": "assets/lyrics/nainuamachoyangukwamilima.txt",
+    "audioPath": "",
+    "reference": "Zab 120"
+  },
+  {
+    "id": 130,
+    "title": "Nakuamkia Maria",
+    "number": 65,
+    "txtPath": "assets/lyrics/nakuamkiamaria.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 131,
+    "title": "Nakuamkia Maria",
+    "number": 65,
+    "txtPath": "assets/lyrics/nakuamkiamaria.txt",
+    "audioPath": "",
+    "reference": "1984"
+  },
+  {
+    "id": 132,
+    "title": "Nakupenda, ee Bwana",
+    "number": 131,
+    "txtPath": "assets/lyrics/nakupendaeebwana.txt",
+    "audioPath": "",
+    "reference": "Zab 17"
+  },
+  {
+    "id": 133,
+    "title": "Nampenda Bwana",
+    "number": 98,
+    "txtPath": "assets/lyrics/nampendabwana.txt",
+    "audioPath": "",
+    "reference": "Zab 114 -115"
+  },
+  {
+    "id": 134,
+    "title": "Nani atatutenga",
+    "number": 46,
+    "txtPath": "assets/lyrics/naniatatutenga.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 135,
+    "title": "Nani huyu apandaye toka jangwa",
+    "number": 275,
+    "txtPath": "assets/lyrics/nanihuyuapandayetokajangwa.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 136,
+    "title": "Naona mbingu wazi",
+    "number": 206,
+    "txtPath": "assets/lyrics/naonambinguwazi.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 137,
+    "title": "Nataka kuimba",
+    "number": 78,
+    "txtPath": "assets/lyrics/natakakuimba.txt",
+    "audioPath": "",
+    "reference": "Zab 56"
+  },
+  {
+    "id": 138,
+    "title": "Nataka kwenda kwa Yerusalemu",
+    "number": 217,
+    "txtPath": "assets/lyrics/natakakwendakwayerusalemu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 139,
+    "title": "Ndiwe tumaini langu, ee Bwana",
+    "number": 281,
+    "txtPath": "assets/lyrics/ndiwetumainilangueebwana.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 140,
+    "title": "Nendeni mwatangazie ndugu zangu",
+    "number": 134,
+    "txtPath": "assets/lyrics/nendenimwatangazienduguzangu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 141,
+    "title": "Niamkapo nitashiba uso wako, ee Bwana",
+    "number": 82,
+    "txtPath": "assets/lyrics/niamkaponitashibausowakoeebwana.txt",
+    "audioPath": "",
+    "reference": "Zab 16"
+  },
+  {
+    "id": 142,
+    "title": "Nilikujuli sha zambi yangu",
+    "number": 105,
+    "txtPath": "assets/lyrics/nilikujulishazambiyangu.txt",
+    "audioPath": "",
+    "reference": "Zab 31"
+  },
+  {
+    "id": 143,
+    "title": "Nilipanua mikono yangu",
+    "number": 283,
+    "txtPath": "assets/lyrics/nilipanuamikonoyangu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 144,
+    "title": "Nilipolala",
+    "number": 270,
+    "txtPath": "assets/lyrics/nilipolala.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 145,
+    "title": "Nilitumainia, nilitumainia Bwana",
+    "number": 77,
+    "txtPath": "assets/lyrics/nilitumainianilitumainiabwana.txt",
+    "audioPath": "",
+    "reference": "Zab 39"
+  },
+  {
+    "id": 146,
+    "title": "Ninakuita, ninakuita, ee Bwana",
+    "number": 125,
+    "txtPath": "assets/lyrics/ninakuitaninakuitaeebwana.txt",
+    "audioPath": "",
+    "reference": "Zab 140"
+  },
+  {
+    "id": 147,
+    "title": "Ninyi ndiyo mwanga wa ulimwengu",
+    "number": 142,
+    "txtPath": "assets/lyrics/ninyindiyomwangawaulimwengu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 148,
+    "title": "Nitainua kikombe cha wokovu",
+    "number": 48,
+    "txtPath": "assets/lyrics/nitainuakikombechawokovu.txt",
+    "audioPath": "",
+    "reference": "Zab 114 -115"
+  },
+  {
+    "id": 149,
+    "title": "Nitamba riki Bwana kila wakati",
+    "number": 113,
+    "txtPath": "assets/lyrics/nitambarikibwanakilawakati.txt",
+    "audioPath": "",
+    "reference": "Zab 34"
+  },
+  {
+    "id": 150,
+    "title": "Nitawatwaa kati ya mataifa",
+    "number": 141,
+    "txtPath": "assets/lyrics/nitawatwaakatiyamataifa.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 151,
+    "title": "Njiwa aliruka",
+    "number": 277,
+    "txtPath": "assets/lyrics/njiwaaliruka.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 152,
+    "title": "Njoo, Mwana wa mtu",
+    "number": 57,
+    "txtPath": "assets/lyrics/njoomwanawamtu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 153,
+    "title": "Njoo, Roho Mtakatifu",
+    "number": 20,
+    "txtPath": "assets/lyrics/njoorohomtakatifu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 154,
+    "title": "Njoo toka Lebanoni",
+    "number": 269,
+    "txtPath": "assets/lyrics/njootokalebanoni.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 155,
+    "title": "Njooni kwangu ninyi wote",
+    "number": 99,
+    "txtPath": "assets/lyrics/njoonikwanguninyiwote.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 156,
+    "title": "Njooni, tumwimbie Bwana",
+    "number": 69,
+    "txtPath": "assets/lyrics/njoonitumwimbiebwana.txt",
+    "audioPath": "",
+    "reference": "Zab 94"
+  },
+  {
+    "id": 157,
+    "title": "Noli me tangere",
+    "number": 287,
+    "txtPath": "assets/lyrics/nolimetangere.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 158,
+    "title": "Nzuri ajabu hema zako",
+    "number": 89,
+    "txtPath": "assets/lyrics/nzuriajabuhemazako.txt",
+    "audioPath": "",
+    "reference": "Wimbo wa Balaam"
+  },
+  {
+    "id": 159,
+    "title": "Omelia ya Paska ya Melitone wa Sardi",
+    "number": 284,
+    "txtPath": "assets/lyrics/omeliayapaskayamelitonewasardi.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 160,
+    "title": "Onjeni na mwone",
+    "number": 75,
+    "txtPath": "assets/lyrics/onjeninamwone.txt",
+    "audioPath": "",
+    "reference": "Zab 33"
+  },
+  {
+    "id": 161,
+    "title": "Palikuwa malaika wawili",
+    "number": 97,
+    "txtPath": "assets/lyrics/palikuwamalaikawawili.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 162,
+    "title": "Pambazuko latia rangi ya zambarau angani",
+    "number": 72,
+    "txtPath": "assets/lyrics/pambazukolatiarangiyazambarauangani.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 163,
+    "title": "Peke yako kwa peke yake",
+    "number": 144,
+    "txtPath": "assets/lyrics/pekeyakokwapekeyake.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 164,
+    "title": "Pentekoste",
+    "number": 53,
+    "txtPath": "assets/lyrics/pentekoste.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 165,
+    "title": "Resurrexit",
+    "number": 153,
+    "txtPath": "assets/lyrics/resurrexit.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 166,
+    "title": "Roho ya Bwana Mungu ni juu yangu",
+    "number": 210,
+    "txtPath": "assets/lyrics/rohoyabwanamungunijuuyangu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 167,
+    "title": "Safari ni ngumu",
+    "number": 32,
+    "txtPath": "assets/lyrics/safariningumu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 168,
+    "title": "Sala kuu II(1)",
+    "number": 8,
+    "txtPath": "assets/lyrics/salakuuii1.txt",
+    "audioPath": "",
+    "reference": "1"
+  },
+  {
+    "id": 169,
+    "title": "Sala kuu II(2)",
+    "number": 21,
+    "txtPath": "assets/lyrics/salakuuii2.txt",
+    "audioPath": "",
+    "reference": "2"
+  },
+  {
+    "id": 170,
+    "title": "Sala yangu ifike mbele yako",
+    "number": 36,
+    "txtPath": "assets/lyrics/salayanguifikembeleyako.txt",
+    "audioPath": "",
+    "reference": "Zab 118"
+  },
+  {
+    "id": 171,
+    "title": "Salamu, Malkia wa mbingu",
+    "number": 110,
+    "txtPath": "assets/lyrics/salamumalkiawambingu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 172,
+    "title": "Sauti ya manabii",
+    "number": 15,
+    "txtPath": "assets/lyrics/sautiyamanabii.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 173,
+    "title": "Sauti ya mpendwa wangu",
+    "number": 276,
+    "txtPath": "assets/lyrics/sautiyampendwawangu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 174,
+    "title": "Shangilieni wanyofu katika Bwana",
+    "number": 129,
+    "txtPath": "assets/lyrics/shangilieniwanyofukatikabwana.txt",
+    "audioPath": "",
+    "reference": "Zab 32"
+  },
+  {
+    "id": 175,
+    "title": "Shangilio kwa Enjili wakati wa Kwaresima",
+    "number": 25,
+    "txtPath": "assets/lyrics/shangiliokwaenjiliwakatiwakwaresima.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 176,
+    "title": "Shema Israel",
+    "number": 218,
+    "txtPath": "assets/lyrics/shemaisrael.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 177,
+    "title": "Shlom lech Mariam",
+    "number": 133,
+    "txtPath": "assets/lyrics/shlomlechmariam.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 178,
+    "title": "Shukrani kwa Yahwe",
+    "number": 39,
+    "txtPath": "assets/lyrics/shukranikwayahwe.txt",
+    "audioPath": "",
+    "reference": "Zab 135"
+  },
+  {
+    "id": 179,
+    "title": "Sifa kwa Mungu juu mbinguni",
+    "number": 4,
+    "txtPath": "assets/lyrics/sifakwamungujuumbinguni.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 180,
+    "title": "Siku ya furaha kuu",
+    "number": 19,
+    "txtPath": "assets/lyrics/sikuyafurahakuu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 181,
+    "title": "Siku ya pumziko",
+    "number": 95,
+    "txtPath": "assets/lyrics/sikuyapumziko.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 182,
+    "title": "Sitakufa",
+    "number": 84,
+    "txtPath": "assets/lyrics/sitakufa.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 183,
+    "title": "Stabat mater",
+    "number": 107,
+    "txtPath": "assets/lyrics/stabatmater.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 184,
+    "title": "Taifa langu",
+    "number": 108,
+    "txtPath": "assets/lyrics/taifalangu.txt",
+    "audioPath": "",
+    "reference": "Maombolezo ya Bwana"
+  },
+  {
+    "id": 185,
+    "title": "Taifa lililotembea katika giza",
+    "number": 88,
+    "txtPath": "assets/lyrics/taifalililotembeakatikagiza.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 186,
+    "title": "Tazama ilivyo vema",
+    "number": 37,
+    "txtPath": "assets/lyrics/tazamailivyovema.txt",
+    "audioPath": "",
+    "reference": "Zab 132"
+  },
+  {
+    "id": 187,
+    "title": "Tazama, kioo chetu ndiye Bwana",
+    "number": 210,
+    "txtPath": "assets/lyrics/tazamakioochetundiyebwana.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 188,
+    "title": "Tazama Mtumishi wangu niliyemteua",
+    "number": 52,
+    "txtPath": "assets/lyrics/tazamamtumishiwanguniliyemteua.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 189,
+    "title": "Tazameni ilivyo vema, onjeni ulivyo mtamu",
+    "number": 38,
+    "txtPath": "assets/lyrics/tazameniilivyovemaonjeniulivyomtamu.txt",
+    "audioPath": "",
+    "reference": "Zab 132"
+  },
+  {
+    "id": 190,
+    "title": "Tazameni, nakuja upesi",
+    "number": 54,
+    "txtPath": "assets/lyrics/tazameninakujaupesi.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 191,
+    "title": "Te Deum",
+    "number": 26,
+    "txtPath": "assets/lyrics/tedeum.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 192,
+    "title": "Tenzi kwa Kristu Mwanga",
+    "number": 17,
+    "txtPath": "assets/lyrics/tenzikwakristumwanga.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 193,
+    "title": "Tenzi kwa upendo",
+    "number": 262,
+    "txtPath": "assets/lyrics/tenzikwaupendo.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 194,
+    "title": "Tenzi ya kujishusha kwake Yesu",
+    "number": 64,
+    "txtPath": "assets/lyrics/tenziyakujishushakwakeyesu.txt",
+    "audioPath": "",
+    "reference": "Kenosis"
+  },
+  {
+    "id": 195,
+    "title": "Tenzi ya majilio",
+    "number": 152,
+    "txtPath": "assets/lyrics/tenziyamajilio.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 196,
+    "title": "Tenzi ya masifu ya asubuhi toka Paska hadi Kupaa",
+    "number": 16,
+    "txtPath": "assets/lyrics/tenziyamasifuyaasubuhitokapaskahadikupaa.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 197,
+    "title": "Tenzi ya masifu ya asubuhi ya Majilio baada ya 16 décembre",
+    "number": 16,
+    "txtPath": "assets/lyrics/tenziyamasifuyaasubuhiyamajiliobaadaya16decembre.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 198,
+    "title": "Tenzi ya masifu ya asubuhi ya Majilio mpaka 16 décembre",
+    "number": 16,
+    "txtPath": "assets/lyrics/tenziyamasifuyaasubuhiyamajiliompaka16decembre.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+
+  {
+    "id": 199,
+    "title": "Tenzi ya masifu ya asubuhi ya Pentekoste",
+    "number": 19,
+    "txtPath": "assets/lyrics/tenziyamasifuyaasubuhiyapentekoste.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 200,
+    "title": "Tenzi ya masifu ya jioni toka Kupaa hadi Pentekoste",
+    "number": 18,
+    "txtPath": "assets/lyrics/tenziyamasifuyajionitokakupaahadipentekoste.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 201,
+    "title": "Tenzi ya masifu ya jioni toka Paska hadi Kupaa",
+    "number": 16,
+    "txtPath": "assets/lyrics/tenziyamasifuyajionitokapaskahadikupaa.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 202,
+    "title": "Tenzi ya masifu ya jioni ya siku ya Kupaa na Tenzi ya masifu ya asubuhi toka Kupaa hadi Petekoste",
+    "number": 17,
+    "txtPath": "assets/lyrics/yamasifuyaasubuhitokakupaahadipetekoste.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 203,
+    "title": "Tenzi y a msalaba mtukufu",
+    "number": 219,
+    "txtPath": "assets/lyrics/tenziyamsalabamtukufu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 204,
+    "title": "Tenzi y a Paska",
+    "number": 72,
+    "txtPath": "assets/lyrics/tenziyapaska.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 205,
+    "title": "Toka shimo la mauti",
+    "number": 16,
+    "txtPath": "assets/lyrics/tokashimolamauti.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 206,
+    "title": "Toka shimoni",
+    "number": 33,
+    "txtPath": "assets/lyrics/tokashimoni.txt",
+    "audioPath": "",
+    "reference": "Zab 129"
+  },
+  {
+    "id": 207,
+    "title": "Twendeni wachungaji",
+    "number": 120,
+    "txtPath": "assets/lyrics/twendeniwachungaji.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 208,
+    "title": "Uje, Roho Mwumbaji",
+    "number": 18,
+    "txtPath": "assets/lyrics/ujerohomwumbaji.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 209,
+    "title": "Ukisikia uvumi mbinguni",
+    "number": 53,
+    "txtPath": "assets/lyrics/ukisikiauvumimbinguni.txt",
+    "audioPath": "",
+    "reference": "Pentekoste"
+  },
+  {
+    "id": 210,
+    "title": "Uliniibia moyo",
+    "number": 292,
+    "txtPath": "assets/lyrics/uliniibiamoyo.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 211,
+    "title": "Ulinivuta, ee Bwana",
+    "number": 289,
+    "txtPath": "assets/lyrics/ulinivutaeebwana.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 212,
+    "title": "Umebarikiwa wewe, Maria",
+    "number": 110,
+    "txtPath": "assets/lyrics/umebarikiwawewemaria.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 213,
+    "title": "Unifiche kwenye siri ya hema yako",
+    "number": 92,
+    "txtPath": "assets/lyrics/unifichekwenyesiriyahemayako.txt",
+    "audioPath": "",
+    "reference": "Zab 26"
+  },
+  {
+    "id": 214,
+    "title": "Unihurumie, ee Mungu",
+    "number": 62,
+    "txtPath": "assets/lyrics/unihurumieeemungu.txt",
+    "audioPath": "",
+    "reference": "Zab 50"
+  },
+  {
+    "id": 215,
+    "title": "Unihurumie, ee Mungu, unihurumie",
+    "number": 63,
+    "txtPath": "assets/lyrics/unihurumieeemunguunihurumie.txt",
+    "audioPath": "",
+    "reference": "Zab 50"
+  },
+  {
+    "id": 216,
+    "title": "Unipeleke mbinguni",
+    "number": 280,
+    "txtPath": "assets/lyrics/unipelekembinguni.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 217,
+    "title": "Uri, uri, ura",
+    "number": 73,
+    "txtPath": "assets/lyrics/uriuriura.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 218,
+    "title": "Usikasirike",
+    "number": 261,
+    "txtPath": "assets/lyrics/usikasirike.txt",
+    "audioPath": "",
+    "reference": "Zab 37"
+  },
+  {
+    "id": 219,
+    "title": "Utangulizi ya Paska",
+    "number": 14,
+    "txtPath": "assets/lyrics/utanguliziyapaska.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 220,
+    "title": "Utanionyesha njia ya uzima",
+    "number": 135,
+    "txtPath": "assets/lyrics/utanionyeshanjiayauzima.txt",
+    "audioPath": "",
+    "reference": "Zab 15"
+  },
+  {
+    "id": 221,
+    "title": "Wakati Bwana",
+    "number": 49,
+    "txtPath": "assets/lyrics/wakatibwana.txt",
+    "audioPath": "",
+    "reference": "Zab 125"
+  },
+  {
+    "id": 222,
+    "title": "Wakati Israeli alipotoka Misri",
+    "number": 58,
+    "txtPath": "assets/lyrics/wakatiisraelialipotokamisri.txt",
+    "audioPath": "",
+    "reference": "Zab 113A"
+  },
+  {
+    "id": 223,
+    "title": "Wandugu, tusimletee mtu yeyote kikwazo",
+    "number": 143,
+    "txtPath": "assets/lyrics/wandugutusimleteemtuyeyotekikwazo.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 224,
+    "title": "Watakuona wafalme",
+    "number": 203,
+    "txtPath": "assets/lyrics/watakuonawafalme.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 225,
+    "title": "Watoto wa Betlemu",
+    "number": 148,
+    "txtPath": "assets/lyrics/watotowabetlemu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 226,
+    "title": "Wazi sauti ya mbinguni",
+    "number": 15,
+    "txtPath": "assets/lyrics/wazisautiyambinguni.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 227,
+    "title": "Wewe, ee Bwana, wastahili sifa katika Sion",
+    "number": 100,
+    "txtPath": "assets/lyrics/weweeebwanawastahilisifakatikasion.txt",
+    "audioPath": "",
+    "reference": "Zab 64"
+  },
+  {
+    "id": 228,
+    "title": "Wewe mzuri",
+    "number": 117,
+    "txtPath": "assets/lyrics/wewemzuri.txt",
+    "audioPath": "",
+    "reference": "Zab 44"
+  },
+  {
+    "id": 229,
+    "title": "Wewe mzuri, rafiki wangu",
+    "number": 140,
+    "txtPath": "assets/lyrics/wewemzurirafikiwangu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 230,
+    "title": "Wewe unayekaa bustanini",
+    "number": 271,
+    "txtPath": "assets/lyrics/weweunayekaabustanini.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 231,
+    "title": "Wimbo wa Balaam",
+    "number": 89,
+    "txtPath": "assets/lyrics/wimbowabalaam.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 232,
+    "title": "Wimbo wa I wa Mtumishi wa Yahwe",
+    "number": 52,
+    "txtPath": "assets/lyrics/wimbowaiwamtumishiwayahwe.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 233,
+    "title": "Wimbo wa II wa Mtumishi wa Yahwe",
+    "number": 203,
+    "txtPath": "assets/lyrics/wimbowaiiwamtumishiwayahwe.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 234,
+    "title": "Wimbo wa III wa Mtumishi wa Yahwe",
+    "number": 207,
+    "txtPath": "assets/lyrics/wimbowaiiiwamtumishiwayahwe.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 235,
+    "title": "Wimbo wa IV wa Mtumishi wa Yahwe",
+    "number": 273,
+    "txtPath": "assets/lyrics/wimbowaivwamtumishiwayahwe.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 236,
+    "title": "Wimbo wa Musa",
+    "number": 56,
+    "txtPath": "assets/lyrics/wimbowamusa.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 237,
+    "title": "Wimbo wa Mwana kondoo",
+    "number": 274,
+    "txtPath": "assets/lyrics/wimbowamwanakondoo.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 238,
+    "title": "Wimbo wa Tobiti",
+    "number": 93,
+    "txtPath": "assets/lyrics/wimbowatobiti.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 239,
+    "title": "Wimbo wa vijana vitatu katika tanuru I",
+    "number": 40,
+    "txtPath": "assets/lyrics/wimbowavijanavitatukatikatanuru1.txt",
+    "audioPath": "",
+    "reference": "Sehemu ya kwanza"
+  },
+  {
+    "id": 240,
+    "title": "Wimbo wa vijana vitatu katika tanuru II",
+    "number": 41,
+    "txtPath": "assets/lyrics/wimbowavijanavitatukatikatanuru2.txt",
+    "audioPath": "",
+    "reference": "Sehemu ya pili"
+  },
+  {
+    "id": 241,
+    "title": "Wimbo wa watoto kwa makesha ya Paska",
+    "number": 83,
+    "txtPath": "assets/lyrics/wimbowawatotokwamakeshayapaska.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 242,
+    "title": "Wimbo wa Yoshwa",
+    "number": 34,
+    "txtPath": "assets/lyrics/wimbowayoshwa.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 243,
+    "title": "Wimbo wa Zakaria",
+    "number": 50,
+    "txtPath": "assets/lyrics/wimbowazakaria.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 244,
+    "title": "Yahwe, ndiwe Mungu wangu",
+    "number": 35,
+    "txtPath": "assets/lyrics/yahwendiwemunguwangu.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 245,
+    "title": "Yakobo",
+    "number": 204,
+    "txtPath": "assets/lyrics/yakobo.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 246,
+    "title": "Yesu alizunguka katika miji yote",
+    "number": 265,
+    "txtPath": "assets/lyrics/yesualizungukakatikamijiyote.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 247,
+    "title": "Yeye hana uzuri",
+    "number": 273,
+    "txtPath": "assets/lyrics/yeyehanauzuri.txt",
+    "audioPath": "",
+    "reference": ""
+  },
+  {
+    "id": 248,
+    "title": "Yu Mtakatifu, yu Mtakatifu",
+    "number": 5,
+    "txtPath": "assets/lyrics/yumtakatifuyumtakatifu.txt",
+    "audioPath": "",
+    "reference": "Wakati wa Kwaresima"
+  },
+  {
+    "id": 249,
+    "title": "Zaidi wamenizulumu",
+    "number": 130,
+    "txtPath": "assets/lyrics/zaidiwamenizulumu.txt",
+    "audioPath": "",
+    "reference": "Zab 128"
+  },
+  {
+    "id": 250,
+    "title": "Zakeo",
+    "number": 147,
+    "txtPath": "assets/lyrics/zakeo.txt",
+    "audioPath": "",
+    "reference": ""
+  }
+]

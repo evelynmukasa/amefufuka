@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "928327171055",
+    "project_id": "amefufuka-62c62",
+    "storage_bucket": "amefufuka-62c62.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:928327171055:android:29ab66a760036f8261541a",
+        "android_client_info": {
+          "package_name": "com.example.amefufuka"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPQEyKBggLqADTkAarSfkzaL7vXLrAVvQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
